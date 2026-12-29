@@ -1,25 +1,17 @@
-Foodie Cart – Food Delivery App
+# foodiecart
 
-- Name:Gayathri S
-- Register Number: 720824103046
-- Department: CSE-A
-- College: HINDUSTHAN INSTITUE OF TECHNOLOGY
-Project Description
+A new Flutter project.
 
-Foodie Cart is a food delivery application developed using Flutter and Dart. It provides users with a simple and convenient food ordering experience through a user-friendly interface.
+## Getting Started
 
-Developed Modules
+This project is a starting point for a Flutter application.
 
-1. Login Page – Allows users to access the application.
-2. Dashboard – Provides the main interface for users to navigate the application.
-3. Notification Tab – Displays notifications and updates to users.
+A few resources to get you started if this is your first Flutter project:
 
-Project Objective
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-To develop a user-friendly food delivery application that makes food ordering easier and more convenient.
-
-Technologies Used
-
-- Flutter Framework
-- Dart Programming Language
-
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
