@@ -1,4 +1,4 @@
-🍔 Foodie Cart – Food Delivery App
+Foodie Cart – Food Delivery App
 
 - Name:Gayathri S
 - Register Number: 720824103046
